@@ -1,22 +1,5 @@
-# samester-1-programming-portfolio
-My Semester 1 programming practice files, lab tasks, and notes.
-# Semester 1 Programming Portfolio
+PF OMPONENT 2:
+The Smart Travel Planner is a C++ program that helps users plan their trips according to their budget and choices. It gives users four destinations to choose from: Murree, Hunza, Swat, and Naran.First the user selects a destination and enters the number of travellers and days of the trip. After that, they can select the activities they want to enjoy during their trip.The program calculates the total cost of the trip, including hotel, transport, food, and activities. It also checks whether the total cost is within the user's budget or over budget.In this way, the Smart Travel Planner makes trip planning easier and helps users manage their expenses according to their budget.
 
-**Student Name:** Qurat ul Ain
-**Roll Number:** F26BSCS043
-**Course:** Introduction to Computing / Programming Fundamentals
-
-## About This Repository
-
-This repository contains my Semester 1 programming practice, lab tasks, and learning notes.
-
-## Folder Guide
-
-- Lab-Tasks/ — programming lab work
-- Practice/ — extra practice programs
-- Notes/ — short course notes
-
-## Tools
-
-- Programming language: C++
-- Editor: Visual Studio
+SUBMITTED BY:QURAT UL AIN
+            HIRA AWAIS
